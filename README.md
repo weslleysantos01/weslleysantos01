@@ -3,7 +3,7 @@
 <p align="center">
   🔐 Aspiring Penetration Tester <br>
   💻 Backend Developer | Segurança de Aplicações <br>
-  🚀 Construindo e quebrando sistemas para aprender
+  
 </p>
 
 ---
